@@ -1,12 +1,6 @@
-<div align="center">
-
 # Prepify
 
-**Practice an interview with a voice-enabled AI interviewer.**
-
-</div>
-
-Give Prepify a role, company, résumé, and job description. Its avatar asks questions, follows up on your answers, and returns feedback when the interview ends. Past sessions help you track your progress.
+An interview practice app with a voice-enabled AI interviewer. Give it a role, company, resume, and job description; answer its questions and review the feedback afterward.
 
 ## Run locally
 
